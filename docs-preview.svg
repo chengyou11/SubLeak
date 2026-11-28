@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="SubLeak Annual Leak Report preview">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120a1c"/><stop offset="1" stop-color="#2a0e26"/></linearGradient>
+  <radialGradient id="glow" cx="0.18" cy="0.02" r="0.8"><stop offset="0" stop-color="#5a1b6b" stop-opacity="0.95"/><stop offset="1" stop-color="#5a1b6b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8203f"/><stop offset="1" stop-color="#ff7518"/></linearGradient>
+</defs>
+<rect width="1200" height="720" fill="url(#bg)"/><rect width="1200" height="720" fill="url(#glow)"/>
+<g fill="#ff7518" opacity="0.35"><circle cx="1090" cy="70" r="76"/><circle cx="1040" cy="45" r="76"/></g>
+<text x="600" y="58" text-anchor="middle" fill="#ff7518" font-family="Arial,sans-serif" font-size="18" letter-spacing="8">TRACK · SUBSCRIPTION VAMPIRE DETECTOR</text>
+<text x="600" y="136" text-anchor="middle" fill="#f6e9ff" font-family="Arial,sans-serif" font-size="72" font-weight="700">Sub<tspan fill="#c8203f">Leak</tspan></text>
+<text x="600" y="190" text-anchor="middle" fill="#ffd8ad" font-family="Arial,sans-serif" font-size="24">You're on track to silently lose <tspan fill="#ff7518" font-weight="700" font-size="30">$1,742</tspan> this year — 3 charges to kill first.</text>
+<text x="600" y="222" text-anchor="middle" fill="#b39ac9" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">ANNUAL LEAK REPORT · AS OF 2026-01-25 · 10 SUBSCRIPTIONS · 108 ROWS</text>
+<text x="70" y="280" fill="#ff7518" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">THE BLOODSUCKERS</text>
+<line x1="70" y1="294" x2="1130" y2="294" stroke="#6b3b8a" stroke-opacity="0.5"/>
+<g font-family="Arial,sans-serif">
+  <g transform="translate(70,320)"><rect width="330" height="130" rx="14" fill="#2a1642" stroke="#703f9a" stroke-opacity="0.4"/><text x="18" y="34" fill="#f6e9ff" font-size="20" font-weight="700">Adobe Creative Cloud</text><text x="18" y="58" fill="#b39ac9" font-size="13">monthly · every 31d</text><text x="18" y="98" fill="#ff7518" font-size="30" font-weight="700">$721.55</text><text x="126" y="98" fill="#b39ac9" font-size="12">/yr</text><rect x="18" y="110" width="294" height="7" rx="4" fill="#0d0616"/><rect x="18" y="110" width="294" height="7" rx="4" fill="url(#bar)"/><text x="312" y="124" fill="#8e74a8" font-size="11" text-anchor="end">confidence 85% · §3</text></g>
+  <g transform="translate(435,320)"><rect width="330" height="130" rx="14" fill="#2a1642" stroke="#703f9a" stroke-opacity="0.4"/><text x="18" y="34" fill="#f6e9ff" font-size="20" font-weight="700">ChatGPT Plus</text><text x="18" y="58" fill="#b39ac9" font-size="13">monthly · every 31d</text><text x="18" y="98" fill="#ff7518" font-size="30" font-weight="700">$235.65</text><text x="126" y="98" fill="#b39ac9" font-size="12">/yr</text><rect x="18" y="110" width="294" height="7" rx="4" fill="#0d0616"/><rect x="18" y="110" width="96" height="7" rx="4" fill="url(#bar)"/></g>
+  <g transform="translate(800,320)"><rect width="330" height="130" rx="14" fill="#2a1642" stroke="#703f9a" stroke-opacity="0.4"/><text x="18" y="34" fill="#f6e9ff" font-size="20" font-weight="700">Netflix</text><text x="18" y="58" fill="#b39ac9" font-size="13">monthly · every 31d</text><text x="18" y="98" fill="#ff7518" font-size="30" font-weight="700">$182.51</text><text x="126" y="98" fill="#b39ac9" font-size="12">/yr</text><rect x="18" y="110" width="294" height="7" rx="4" fill="#0d0616"/><rect x="18" y="110" width="74" height="7" rx="4" fill="url(#bar)"/></g>
+</g>
+<text x="70" y="490" fill="#ff7518" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">SUSPICIOUS ACTIVITY</text>
+<g font-family="Arial,sans-serif" font-size="15" fill="#e7cff5">
+<rect x="70" y="508" width="1060" height="38" rx="8" fill="#261239" stroke="#c8203f" stroke-width="3" stroke-opacity="0.8"/><text x="86" y="533">📈 Adobe Creative Cloud crept up $7.50 (+13%) — §6</text>
+<rect x="70" y="556" width="1060" height="38" rx="8" fill="#261239" stroke="#7b4fa8" stroke-width="3" stroke-opacity="0.8"/><text x="86" y="581">👯 iCloud billed twice — $58.68/yr — §5</text>
+<rect x="70" y="604" width="1060" height="38" rx="8" fill="#261239" stroke="#ff7518" stroke-width="3" stroke-opacity="0.8"/><text x="86" y="629">⏳ iCloud already converted on 2025-09-15 — §7</text>
+</g>
+<text x="600" y="690" text-anchor="middle" fill="#7d6494" font-family="Arial,sans-serif" font-size="13">🦇 sandbox data only · no credentials, no transfers · every flag traceable to SPEC.md</text>
+</svg>

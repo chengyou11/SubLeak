@@ -11,6 +11,12 @@ Halloween-themed report page.
 **Safety boundary:** sandbox data only. No credentials, no bank logins, no
 money movement, no financial advice. Everything runs locally.
 
+## Preview
+
+![SubLeak Halloween Annual Leak Report](docs-preview.svg)
+
+*Generated from `data/sample-statement.csv` with `npm run report`. The page shows the one-line verdict, vampire meter cards, and explainable flags (each linked to SPEC.md rules).*
+
 ## Quick start
 
 ```bash
